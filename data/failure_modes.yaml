@@ -1,0 +1,6 @@
+train: ../data/failure_modes/images/train
+val: ../data/failure_modes/images/val
+test: ../data/failure_modes/images/test
+
+nc: 1
+names: ['failure']
